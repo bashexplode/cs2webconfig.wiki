@@ -1,5 +1,5 @@
 # Overview
-I've run into several instances where I was worried about first IP/domain contact that incident response was monitoring during Red Team operations. There have been a lot of great uses of Azure functions in recent time, and I realized no one was really using simple IIS servers for redirection. Combined with that, understanding the Azure Web Application Service set up made me realize that the virtual hosting and automatic Microsoft SSL certificates was extremely enticing to blend in with normal web traffic.
+I've run into several instances where I was worried about first IP/domain contact that incident response was monitoring during Red Team operations. There have been a lot of great uses of Azure functions in recent time, and I realized no one was really using simple IIS servers for redirection. Combined with that, understanding Azure Web Application Services are just virtually hosted IIS servers that grant automatic Microsoft SSL certificates makes using them extremely enticing to blend in with normal web traffic. So here's a quick walkthrough on how to set up an Azure Application Service as a redirector for your C2.
 
 ### Pros
 - Shared IP space with legitimate web sites
